@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Distribusi Kitab Santri",
+  "description": "Sistem informasi manajemen distribusi kitab santri, kurikulum, kontrol stok gudang, dan rekapan pembelian buku hilang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

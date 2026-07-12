@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=VT323&family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "VT323", monospace;
+  --font-mono: "Share Tech Mono", monospace;
+}
+
+/* Custom print style for exporting without book photos */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-no-photo {
+    display: none !important;
+  }
+  .print-card-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+/* Minecraft blocky UI enhancements */
+.minecraft-border {
+  border: 4px solid #1a100a;
+  box-shadow: inset -4px -4px 0px 0px #0c0705, inset 4px 4px 0px 0px #4e3527;
+}
+
+.minecraft-btn {
+  border: 4px solid #1c1c1c;
+  box-shadow: inset -4px -4px 0px 0px #4a4a4a, inset 4px 4px 0px 0px #bfbfbf;
+}
+
+.minecraft-btn-active {
+  border: 4px solid #1c1c1c;
+  box-shadow: inset 4px 4px 0px 0px #4a4a4a;
+}
+
+/* Smooth custom scrolls */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.5);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.8);
+}
+
+/* --- High Contrast Theme Overrides --- */
+
+/* Modern Light Theme: Force slate and gray texts to be highly readable on light backgrounds */
+.theme-modern-light {
+  color: #0f172a !important; /* Slate 900 base text */
+}
+.theme-modern-light .text-slate-400,
+.theme-modern-light .text-gray-400,
+.theme-modern-light .text-neutral-400 {
+  color: #334155 !important; /* Slate 700 - safe 6+:1 contrast */
+}
+.theme-modern-light .text-slate-500,
+.theme-modern-light .text-gray-500,
+.theme-modern-light .text-neutral-500 {
+  color: #1e293b !important; /* Slate 800 - safe 9:1 contrast */
+}
+.theme-modern-light .text-slate-600,
+.theme-modern-light .text-gray-600,
+.theme-modern-light .text-neutral-600 {
+  color: #0f172a !important; /* Slate 900 - maximum contrast */
+}
+.theme-modern-light .text-slate-300,
+.theme-modern-light .text-gray-300 {
+  color: #475569 !important; /* Slate 600 */
+}
+.theme-modern-light .text-slate-700,
+.theme-modern-light .text-gray-700 {
+  color: #090d16 !important; /* Slate 950 */
+}
+
+/* Modern Dark Theme: Force slate/gray texts to be highly readable on dark slate-950/slate-900 backgrounds */
+.theme-modern-dark {
+  color: #ffffff !important; /* Pure white base text */
+}
+.theme-modern-dark .text-slate-400,
+.theme-modern-dark .text-gray-400,
+.theme-modern-dark .text-neutral-400 {
+  color: #cbd5e1 !important; /* Slate 300 - very bright */
+}
+.theme-modern-dark .text-slate-500,
+.theme-modern-dark .text-gray-500,
+.theme-modern-dark .text-neutral-500 {
+  color: #e2e8f0 !important; /* Slate 200 - very high contrast */
+}
+.theme-modern-dark .text-slate-600,
+.theme-modern-dark .text-gray-600,
+.theme-modern-dark .text-neutral-600 {
+  color: #f1f5f9 !important; /* Slate 100 - near white */
+}
+.theme-modern-dark .text-slate-300,
+.theme-modern-dark .text-gray-300 {
+  color: #f8fafc !important; /* Slate 50 */
+}
+.theme-modern-dark .text-slate-700,
+.theme-modern-dark .text-gray-700 {
+  color: #ffffff !important;
+}
+
+/* Minecraft Theme: Force warm beige/browns to have stunning and high contrast on dark brown (#18110b / #2c1d11) */
+.theme-minecraft {
+  color: #ffffff !important; /* Pure white base */
+}
+.theme-minecraft .text-slate-400,
+.theme-minecraft .text-gray-400,
+.theme-minecraft .text-neutral-400,
+.theme-minecraft .text-slate-500,
+.theme-minecraft .text-gray-500,
+.theme-minecraft .text-neutral-500 {
+  color: #fcf6e6 !important; /* Very bright, warm cream-white */
+}
+.theme-minecraft .text-slate-300,
+.theme-minecraft .text-gray-300,
+.theme-minecraft .text-[#f4ecd8] {
+  color: #ffffff !important; /* Pure white */
+}
+.theme-minecraft .text-slate-600,
+.theme-minecraft .text-gray-600,
+.theme-minecraft .text-slate-700,
+.theme-minecraft .text-gray-700,
+.theme-minecraft .text-slate-800,
+.theme-minecraft .text-gray-800 {
+  color: #ffffff !important; /* High contrast white */
+}
+.theme-minecraft .text-[#e4a115] {
+  color: #ffb82b !important; /* Brighter gold for extreme visibility */
+}
